@@ -1,6 +1,10 @@
-# Systom.Shot
+<p align="center">
+  <img src="SystomShot/Resources/AppIcon-1024.png" width="128" height="128" alt="Systom.Shot icon" />
+</p>
 
-A tailored, fast macOS screenshot and quick-annotation utility. Part of the **Systom** suite alongside [Systom](https://github.com/Shift2Labs/Systom) (Finder alternative), **Systom.IO**, and **Systom.Text**.
+<h1 align="center">Systom.Shot</h1>
+
+A tailored, fast macOS screenshot and quick-annotation utility. Part of the **Systom** suite alongside [Systom.IO](https://github.com/Shift2Labs/Systom.IO) (Finder alternative) and [Systom.Text](https://github.com/Shift2Labs/Systom.Text).
 
 **Requirements:** macOS 14 or later.
 
