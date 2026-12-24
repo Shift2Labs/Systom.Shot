@@ -1,0 +1,19 @@
+# Gitleaks overrides. Extends the default rule set.
+
+title = "Systom.Shot gitleaks"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+# UserDefaults preference key names, not credentials.
+description = "Systom.Shot preference persistence keys"
+paths = [
+  '''SystomShot/Services/ShotSettingsStore\.swift''',
+]
+regexes = [
+  '''systom\.shot\.saveLocation''',
+  '''systom\.shot\.defaultFormat''',
+  '''systom\.shot\.copyToClipboard''',
+  '''systom\.shot\.filenameTemplate''',
+]
