@@ -1,7 +1,6 @@
 import AppKit
 import SwiftUI
 
-
 struct ContentView: View {
     @EnvironmentObject private var settings: ShotSettingsStore
     @EnvironmentObject private var captures: CaptureCoordinator
