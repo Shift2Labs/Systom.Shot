@@ -61,7 +61,7 @@ swift scripts/generate-icons.swift path/to/1024.png
 # → dist/Systom.Shot-0.1.0.dmg
 ```
 
-Pushing a `v*` tag runs `.github/workflows/package.yml`, builds the DMG, and attaches it to a GitHub Release. Configure `APPLE_CERTIFICATE_*` / App Store Connect API secrets for Developer ID signing and notarization (optional; ad-hoc builds still package).
+Pushing a `v*` tag runs `.github/workflows/package.yml` (org reusable `swift-app-package`), builds the DMG, and attaches it to a GitHub Release with SBOM and checksums. Configure `APPLE_CERTIFICATE_*`, `APPLE_SIGNING_IDENTITY`, and `APPLE_NOTARY_*` secrets for Developer ID signing and notarization (optional while `require_signing` is false; ad-hoc builds still package).
 
 ## Suite
 
@@ -74,4 +74,4 @@ Pushing a `v*` tag runs `.github/workflows/package.yml`, builds the DMG, and att
 
 ## License
 
-Proprietary — Shift2Labs. All rights reserved unless otherwise noted.
+See [`LICENSE`](LICENSE) — proprietary and confidential; all rights reserved by Shift 2 Labs.
